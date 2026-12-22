@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `jackson-databind` 2.18.9 to 2.18.11, in the provider and in the archetype template, to close the open Dependabot security alerts.
+
 ## 0.4.0 — 2026-07-19
 
 - Fixed a duplicate-lookup bug in `LegacyUserStorageProvider#searchForUserByUserAttributeStream`:
