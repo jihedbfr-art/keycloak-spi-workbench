@@ -24,7 +24,7 @@
         <keycloak.version>${keycloakVersion}</keycloak.version>
         <junit.version>5.10.2</junit.version>
         <testcontainers.version>1.21.3</testcontainers.version>
-        <jackson.version>2.18.9</jackson.version>
+        <jackson.version>2.18.11</jackson.version>
     </properties>
 
     <dependencies>
