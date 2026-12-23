@@ -48,7 +48,7 @@
         <keycloak.version>26.7.2</keycloak.version>
         <junit.version>5.10.2</junit.version>
         <testcontainers.version>1.21.3</testcontainers.version>
-        <kafka-clients.version>4.3.1</kafka-clients.version>
+        <kafka-clients.version>4.3.2</kafka-clients.version>
         <jackson.version>2.18.11</jackson.version>
         <sentry.version>7.14.0</sentry.version>
     </properties>
